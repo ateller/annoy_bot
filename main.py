@@ -61,12 +61,11 @@ async def annoy(event):
     author = await event.get_sender()
     chat = await event.get_chat()
 
-    print(event)
-    print(event.text)
-    print(chat.id)
+    #print(event)
+    #print(event.text)
+    #print(chat.id)
     #print(author)
     #print(chat)
-    #print(chat.id)
     #print(isinstance(chat, types.Chat))
     #print(isinstance(chat, types.Channel))
 
