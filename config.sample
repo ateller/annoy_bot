@@ -1,0 +1,11 @@
+api_id = 12345678
+api_hash = 'some_hash'
+
+my_id = 123456789
+annoy_id = 123456789
+chat_id = 123456789
+bot_token = 'token'
+
+phrase = 'phrase'
+start = 'start'
+stop = 'stop'
