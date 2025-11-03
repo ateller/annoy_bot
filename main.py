@@ -1,6 +1,6 @@
 from telethon import TelegramClient, events, types
 from telethon.extensions import markdown
-from config import api_id, api_hash, my_id, annoy_id, bot_token, chat_id, phrase, start, stop
+from config import api_id, api_hash, my_id, annoy_id, bot_token, chat_id, phrase, start_for_annoyee, stop_for_annoyee, start_for_else, stop_for_else
 
 import logging
 import re
@@ -102,6 +102,13 @@ async def annoy(event):
         plain_text = event.raw_text
 
     if (chat.id == my_id) or event.mentioned:
+        if author.id == annoy_id:
+            start = start_for_annoyee
+            stop = stop_for_annoyee
+        else:
+            start = start_for_else
+            stop = stop_for_else
+
         if plain_text == stop:
             paused = True
             await event.reply("Чтобы возобновить, напишите мне " + start)

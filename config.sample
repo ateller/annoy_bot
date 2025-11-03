@@ -7,5 +7,7 @@ chat_id = 123456789
 bot_token = 'token'
 
 phrase = 'phrase'
-start = 'start'
-stop = 'stop'
+start_for_annoyee = 'start'
+stop_for_annoyee = 'stop'
+start_for_else = 'start2'
+stop_for_else = 'stop2'
